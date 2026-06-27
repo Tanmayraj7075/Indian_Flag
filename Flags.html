@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Flying Indian Flag</title>
+
+<link rel="stylesheet" href="Flags.css">
+</head>
+
+<body>
+
+<div class="flag-container" id="flag">
+    <div class="strip saffron"></div>
+    <div class="strip white">
+        <div class="chakra"></div>
+    </div>
+    <div class="strip green"></div>
+</div>
+
+<script>
+    // Add waving effect after all strips arrive
+    setTimeout(() => {
+        document.getElementById("flag").classList.add("wave");
+    }, 2500);
+</script>
+
+</body>
+</html>
